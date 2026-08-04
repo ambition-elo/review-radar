@@ -13,6 +13,12 @@ GOLDEN = [
     ("Downloads for offline are a lifesaver on my commute.", False),
     ("Keeps logging me out randomly.", True),
     ("Customer support was quick and helpful.", False),
+    # --- harder cases: sarcasm, negation, mixed sentiment ---
+    ("Wow, another update that breaks everything. Just brilliant.", True),   # sarcasm
+    ("Not bad, actually way better than I expected.", False),                # negation -> positive
+    ("Great content BUT it drains my battery like crazy.", True),            # mixed, real complaint
+    ("It's fine I guess. Does the job.", False),                             # lukewarm, not a complaint
+    ("Five stars for the shows, zero for the buffering.", True),             # mixed
 ]
 NEG = {"negative", "mixed"}
 
